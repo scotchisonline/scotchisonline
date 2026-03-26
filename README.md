@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">Introductions by, pookieScotch</h1>
 
-<!--
-**scotchisonline/scotchisonline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Average+Dumbass;Singer;My+Screen+Broke&center=true&width=500&height=50">
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧑‍💻 About Me
+  - Currently Trying to Learn Python (CS50P)
+  - Participated in Multiple Singing Competitions as a Choir Member
+
+---
+
+### ⚙️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=scotchisonline&show_icons=true&theme=radical" />
+</p>
+
+---
+
+### 🔗 Connect With Me
+- [Instagram](https://www.instagram.com/pookiescotch/)
